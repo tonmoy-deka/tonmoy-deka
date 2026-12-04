@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 📍 About Me:
 Hello, I'm Tonmoy Deka 👋 — a Computer Science & Engineering undergraduate.<br><br>🌱 Currently learning Python and its data analysis libraries.<br>📊 Interested in exploring data and finding meaningful insights.<br>💻 Using GitHub to share my code, experiments and learning progress.<br>📫 Reach me at: dekatonmoy7@gmail.com
 
 
